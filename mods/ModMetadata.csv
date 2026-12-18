@@ -19,6 +19,9 @@ QMOD_META_anytext_TRANSLATOR,"mod translators of anytext, add your name here if 
 QMOD_META_BeatLeader_NAME,mod name of BeatLeader (1.45.3),BeatLeader
 QMOD_META_BeatLeader_DESC,mod description of BeatLeader (1.45.3),"beatleader.com | In-game leaderboards for custom and OST maps | Score replays | Clans, events, playlists and much more"
 QMOD_META_BeatLeader_TRANSLATOR,"mod translators of BeatLeader, add your name here if you translate this mod.",
+QMOD_META_beatmapscanner_NAME,mod name of beatmapscanner (1.40.8),Beatmap Scanner
+QMOD_META_beatmapscanner_DESC,mod description of beatmapscanner (1.40.8),"Ratings, stars, crouch walls, BeatSaver rating and linearity in song select. Data from BeatLeader, ScoreSaber and BeatSaver."
+QMOD_META_beatmapscanner_TRANSLATOR,"mod translators of beatmapscanner, add your name here if you translate this mod.",
 QMOD_META_beatsync_NAME,mod name of beatsync (1.45.3),BeatSync
 QMOD_META_beatsync_DESC,mod description of beatsync (1.45.3),Syncs beatmaps from PC over to Quest
 QMOD_META_beatsync_TRANSLATOR,"mod translators of beatsync, add your name here if you translate this mod.",
@@ -43,8 +46,8 @@ QMOD_META_bsl_TRANSLATOR,"mod translators of bsl, add your name here if you tran
 QMOD_META_BSMapLoader_NAME,mod name of BSMapLoader (1.40.8),BSMapLoader
 QMOD_META_BSMapLoader_DESC,mod description of BSMapLoader (1.40.8),"""A human-readable alternative to Beat Saber's v4 .dat format. Instead of editing raw JSON, write maps in plain .bsmap text files with simple keywords like NOTE, WALL, and LIGHT. Automatically converts to v4 .dat and lightshow files at startup. See https://github.com/VoidNachos/BSMapLoader for the full format guide. Requires SongCore."
 QMOD_META_BSMapLoader_TRANSLATOR,"mod translators of BSMapLoader, add your name here if you translate this mod.",
-QMOD_META_bsml_NAME,mod name of bsml (1.45.3),BSML
-QMOD_META_bsml_DESC,mod description of bsml (1.45.3),Library that parses BeatSaber Markup Language to create UI elements
+QMOD_META_bsml_NAME,mod name of bsml (1.47.0),BSML
+QMOD_META_bsml_DESC,mod description of bsml (1.47.0),Library that parses BeatSaber Markup Language to create UI elements
 QMOD_META_bsml_TRANSLATOR,"mod translators of bsml, add your name here if you translate this mod.",
 QMOD_META_BSNightcoreQuest_NAME,mod name of BSNightcoreQuest (1.45.3),BSNightcoreQuest
 QMOD_META_BSNightcoreQuest_DESC,mod description of BSNightcoreQuest (1.45.3),Removes pitch compensation to make songs go nightcore on different speed
@@ -67,6 +70,9 @@ QMOD_META_chatui_TRANSLATOR,"mod translators of chatui, add your name here if yo
 QMOD_META_christmas_NAME,mod name of christmas (1.40.8),Christmas
 QMOD_META_christmas_DESC,mod description of christmas (1.40.8),Turn your Beat Saber into a christmas wonderland!
 QMOD_META_christmas_TRANSLATOR,"mod translators of christmas, add your name here if you translate this mod.",
+QMOD_META_christmaseve_NAME,mod name of christmaseve (1.40.8),Christmas Eve
+QMOD_META_christmaseve_DESC,mod description of christmaseve (1.40.8),"Celebrate Christmas Eve on a peaceful, snowy alpine winter night."
+QMOD_META_christmaseve_TRANSLATOR,"mod translators of christmaseve, add your name here if you translate this mod.",
 QMOD_META_chroma_NAME,mod name of chroma (1.40.8),Chroma
 QMOD_META_chroma_DESC,mod description of chroma (1.40.8),Colors!
 QMOD_META_chroma_TRANSLATOR,"mod translators of chroma, add your name here if you translate this mod.",
@@ -148,6 +154,9 @@ QMOD_META_jdfixer_TRANSLATOR,"mod translators of jdfixer, add your name here if 
 QMOD_META_lapiz_NAME,mod name of lapiz (1.45.3),Lapiz
 QMOD_META_lapiz_DESC,mod description of lapiz (1.45.3),Lapiz makes modders' lives easier by exposing utilities to them cleanly. This mod does nothing on its own.
 QMOD_META_lapiz_TRANSLATOR,"mod translators of lapiz, add your name here if you translate this mod.",
+QMOD_META_Loqolizer_NAME,mod name of Loqolizer (1.45.3),Loqolizer
+QMOD_META_Loqolizer_DESC,mod description of Loqolizer (1.45.3),Translate your game and mods
+QMOD_META_Loqolizer_TRANSLATOR,"mod translators of Loqolizer, add your name here if you translate this mod.",
 QMOD_META_MappingExtensions_NAME,mod name of MappingExtensions (1.40.8),Mapping Extensions
 QMOD_META_MappingExtensions_DESC,mod description of MappingExtensions (1.40.8),"This adds a host of new things you can do with your maps as a mapper, and allows you to play said maps as a player. An update of the port of the PC original mod by Kyle 1413. Previously maintained by zoller27osu."
 QMOD_META_MappingExtensions_TRANSLATOR,"mod translators of MappingExtensions, add your name here if you translate this mod.",
@@ -169,7 +178,7 @@ QMOD_META_multiplayer-core_TRANSLATOR,"mod translators of multiplayer-core, add 
 QMOD_META_multiplayer-extensions_NAME,mod name of multiplayer-extensions (1.40.8),MultiplayerExtensions
 QMOD_META_multiplayer-extensions_DESC,mod description of multiplayer-extensions (1.40.8),"Port of MultiplayerExtensions, the PC mod that adds extra features to multiplayer"
 QMOD_META_multiplayer-extensions_TRANSLATOR,"mod translators of multiplayer-extensions, add your name here if you translate this mod.",
-QMOD_META_newyears_NAME,mod name of newyears (1.40.8),New Year's Theme
+QMOD_META_newyears_NAME,mod name of newyears (1.40.8),New Year's
 QMOD_META_newyears_DESC,mod description of newyears (1.40.8),Happy New Years!
 QMOD_META_newyears_TRANSLATOR,"mod translators of newyears, add your name here if you translate this mod.",
 QMOD_META_NoodleExtensions_NAME,mod name of NoodleExtensions (1.40.8),NoodleExtensions
@@ -220,6 +229,9 @@ QMOD_META_qounters++_TRANSLATOR,"mod translators of qounters++, add your name he
 QMOD_META_QuestSounds_NAME,mod name of QuestSounds (1.40.8),QuestSounds
 QMOD_META_QuestSounds_DESC,mod description of QuestSounds (1.40.8),Allows users to change their sfx sounds and in-game music easily!
 QMOD_META_QuestSounds_TRANSLATOR,"mod translators of QuestSounds, add your name here if you translate this mod.",
+QMOD_META_quickrestart_NAME,mod name of quickrestart (1.45.3),Quick Restart
+QMOD_META_quickrestart_DESC,mod description of quickrestart (1.45.3),Restart a song with the press of a button
+QMOD_META_quickrestart_TRANSLATOR,"mod translators of quickrestart, add your name here if you translate this mod.",
 QMOD_META_qustommenu_NAME,mod name of qustommenu (1.40.8),Qustom Menu
 QMOD_META_qustommenu_DESC,mod description of qustommenu (1.40.8),"Customize the Beat Saber menu, add custom banners and quotes"
 QMOD_META_qustommenu_TRANSLATOR,"mod translators of qustommenu, add your name here if you translate this mod.",
@@ -238,6 +250,9 @@ QMOD_META_replay_TRANSLATOR,"mod translators of replay, add your name here if yo
 QMOD_META_scorepercentage_NAME,mod name of scorepercentage (1.40.8),Score Percentage
 QMOD_META_scorepercentage_DESC,mod description of scorepercentage (1.40.8),shows extra information after completing a level
 QMOD_META_scorepercentage_TRANSLATOR,"mod translators of scorepercentage, add your name here if you translate this mod.",
+QMOD_META_seasonalthemes_NAME,mod name of seasonalthemes (1.45.3),Holiday Theme Switcher
+QMOD_META_seasonalthemes_DESC,mod description of seasonalthemes (1.45.3),"Switch between seasonal Beat Saber menu themes, or let the local calendar choose in Dynamic mode."
+QMOD_META_seasonalthemes_TRANSLATOR,"mod translators of seasonalthemes, add your name here if you translate this mod.",
 QMOD_META_simplesabers_NAME,mod name of simplesabers (1.40.8),SimpleSabers
 QMOD_META_simplesabers_DESC,mod description of simplesabers (1.40.8),Tweak the default saber and trail
 QMOD_META_simplesabers_TRANSLATOR,"mod translators of simplesabers, add your name here if you translate this mod.",
@@ -262,8 +277,8 @@ QMOD_META_songcore_TRANSLATOR,"mod translators of songcore, add your name here i
 QMOD_META_songdownloader_NAME,mod name of songdownloader (1.45.3),SongDownloader
 QMOD_META_songdownloader_DESC,mod description of songdownloader (1.45.3),Download Custom Songs at Runtime
 QMOD_META_songdownloader_TRANSLATOR,"mod translators of songdownloader, add your name here if you translate this mod.",
-QMOD_META_spotify-search_NAME,mod name of spotify-search (1.40.8),Spotify Search
-QMOD_META_spotify-search_DESC,mod description of spotify-search (1.40.8),Access your Spotify playlists and quickly search for matching custom maps!
+QMOD_META_spotify-search_NAME,mod name of spotify-search (1.45.3),Spotify Search
+QMOD_META_spotify-search_DESC,mod description of spotify-search (1.45.3),Access your Spotify playlists and quickly search for matching custom maps!
 QMOD_META_spotify-search_TRANSLATOR,"mod translators of spotify-search, add your name here if you translate this mod.",
 QMOD_META_SqoreToggler_NAME,mod name of SqoreToggler (1.40.8),SqoreToggler
 QMOD_META_SqoreToggler_DESC,mod description of SqoreToggler (1.40.8),Toggle score submissions with the flip of a switch!
@@ -295,6 +310,9 @@ QMOD_META_unicode_TRANSLATOR,"mod translators of unicode, add your name here if 
 QMOD_META_metacore-bs_NAME,mod name of metacore-bs (1.45.3),MetaCoreBS
 QMOD_META_metacore-bs_DESC,mod description of metacore-bs (1.45.3),Beat Saber-specific utilities for mod developers
 QMOD_META_metacore-bs_TRANSLATOR,"mod translators of metacore-bs, add your name here if you translate this mod.",
+QMOD_META_beatsaber-hook_NAME,mod name of beatsaber-hook (1.45.3),beatsaber-hook
+QMOD_META_beatsaber-hook_DESC,mod description of beatsaber-hook (1.45.3),Provides modding utilities for unity il2cpp games
+QMOD_META_beatsaber-hook_TRANSLATOR,"mod translators of beatsaber-hook, add your name here if you translate this mod.",
 QMOD_META_BSFixes_NAME,mod name of BSFixes (1.45.3),BS Fixes
 QMOD_META_BSFixes_DESC,mod description of BSFixes (1.45.3),Fixes for bugs in the base game
 QMOD_META_BSFixes_TRANSLATOR,"mod translators of BSFixes, add your name here if you translate this mod.",
