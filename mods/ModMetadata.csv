@@ -112,8 +112,8 @@ QMOD_META_EasyOffsetQuest_TRANSLATOR,"mod translators of EasyOffsetQuest, add yo
 QMOD_META_ExpCounter_NAME,mod name of ExpCounter (1.40.8),ExpCounter
 QMOD_META_ExpCounter_DESC,mod description of ExpCounter (1.40.8),Qounters counter for BeatLeader experience system
 QMOD_META_ExpCounter_TRANSLATOR,"mod translators of ExpCounter, add your name here if you translate this mod.",
-QMOD_META_FakeId_NAME,mod name of FakeId (1.45.3),Fake ID
-QMOD_META_FakeId_DESC,mod description of FakeId (1.45.3),Sets the player age to an adult.
+QMOD_META_FakeId_NAME,mod name of FakeId (1.47.0),Fake ID
+QMOD_META_FakeId_DESC,mod description of FakeId (1.47.0),Sets the player age to an adult.
 QMOD_META_FakeId_TRANSLATOR,"mod translators of FakeId, add your name here if you translate this mod.",
 QMOD_META_FasterScroll_NAME,mod name of FasterScroll (1.45.3),Faster Scroll
 QMOD_META_FasterScroll_DESC,mod description of FasterScroll (1.45.3),Find your song faster with this mod.
@@ -151,8 +151,8 @@ QMOD_META_IntroSkip_TRANSLATOR,"mod translators of IntroSkip, add your name here
 QMOD_META_jdfixer_NAME,mod name of jdfixer (1.40.8),JDFixer
 QMOD_META_jdfixer_DESC,mod description of jdfixer (1.40.8),"Configure your Jump Distance, Speed, and more with ultra precision!"
 QMOD_META_jdfixer_TRANSLATOR,"mod translators of jdfixer, add your name here if you translate this mod.",
-QMOD_META_lapiz_NAME,mod name of lapiz (1.45.3),Lapiz
-QMOD_META_lapiz_DESC,mod description of lapiz (1.45.3),Lapiz makes modders' lives easier by exposing utilities to them cleanly. This mod does nothing on its own.
+QMOD_META_lapiz_NAME,mod name of lapiz (1.47.0),Lapiz
+QMOD_META_lapiz_DESC,mod description of lapiz (1.47.0),Lapiz makes modders' lives easier by exposing utilities to them cleanly. This mod does nothing on its own.
 QMOD_META_lapiz_TRANSLATOR,"mod translators of lapiz, add your name here if you translate this mod.",
 QMOD_META_Loqolizer_NAME,mod name of Loqolizer (1.45.3),Loqolizer
 QMOD_META_Loqolizer_DESC,mod description of Loqolizer (1.45.3),Translate your game and mods
@@ -187,8 +187,8 @@ QMOD_META_NoodleExtensions_TRANSLATOR,"mod translators of NoodleExtensions, add 
 QMOD_META_NoPromo_NAME,mod name of NoPromo (1.45.3),NoPromo
 QMOD_META_NoPromo_DESC,mod description of NoPromo (1.45.3),Hides the promo banner on the main screen.
 QMOD_META_NoPromo_TRANSLATOR,"mod translators of NoPromo, add your name here if you translate this mod.",
-QMOD_META_Nya_NAME,mod name of Nya (1.45.3),Nya
-QMOD_META_Nya_DESC,mod description of Nya (1.45.3),Beat Saber mod for displaying nya-tastic images from various anime themed web APIs!
+QMOD_META_Nya_NAME,mod name of Nya (1.47.0),Nya
+QMOD_META_Nya_DESC,mod description of Nya (1.47.0),Beat Saber mod for displaying nya-tastic images from various anime themed web APIs!
 QMOD_META_Nya_TRANSLATOR,"mod translators of Nya, add your name here if you translate this mod.",
 QMOD_META_paper2_scotland2_NAME,mod name of paper2_scotland2 (1.45.3),Paperlog Scotland2
 QMOD_META_paper2_scotland2_DESC,mod description of paper2_scotland2 (1.45.3),Paperlog Bootstrapper for Scotland2 modloader
@@ -271,8 +271,8 @@ QMOD_META_snipefeed_TRANSLATOR,"mod translators of snipefeed, add your name here
 QMOD_META_songchartvisualizer_NAME,mod name of songchartvisualizer (1.40.8),SongChartVisualizer
 QMOD_META_songchartvisualizer_DESC,mod description of songchartvisualizer (1.40.8),
 QMOD_META_songchartvisualizer_TRANSLATOR,"mod translators of songchartvisualizer, add your name here if you translate this mod.",
-QMOD_META_songcore_NAME,mod name of songcore (1.45.3),SongCore
-QMOD_META_songcore_DESC,mod description of songcore (1.45.3),"Adds songloading, map requirement handling and related utilities to the game."
+QMOD_META_songcore_NAME,mod name of songcore (1.47.0),SongCore
+QMOD_META_songcore_DESC,mod description of songcore (1.47.0),"Adds songloading, map requirement handling and related utilities to the game."
 QMOD_META_songcore_TRANSLATOR,"mod translators of songcore, add your name here if you translate this mod.",
 QMOD_META_songdownloader_NAME,mod name of songdownloader (1.45.3),SongDownloader
 QMOD_META_songdownloader_DESC,mod description of songdownloader (1.45.3),Download Custom Songs at Runtime
@@ -313,6 +313,6 @@ QMOD_META_metacore-bs_TRANSLATOR,"mod translators of metacore-bs, add your name 
 QMOD_META_beatsaber-hook_NAME,mod name of beatsaber-hook (1.45.3),beatsaber-hook
 QMOD_META_beatsaber-hook_DESC,mod description of beatsaber-hook (1.45.3),Provides modding utilities for unity il2cpp games
 QMOD_META_beatsaber-hook_TRANSLATOR,"mod translators of beatsaber-hook, add your name here if you translate this mod.",
-QMOD_META_BSFixes_NAME,mod name of BSFixes (1.45.3),BS Fixes
-QMOD_META_BSFixes_DESC,mod description of BSFixes (1.45.3),Fixes for bugs in the base game
+QMOD_META_BSFixes_NAME,mod name of BSFixes (1.47.0),BS Fixes
+QMOD_META_BSFixes_DESC,mod description of BSFixes (1.47.0),Fixes for bugs in the base game
 QMOD_META_BSFixes_TRANSLATOR,"mod translators of BSFixes, add your name here if you translate this mod.",
