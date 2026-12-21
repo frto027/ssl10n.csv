@@ -181,7 +181,6 @@ class LocalVersionSource {
                 if(true /* merge mode */){
                     let merged = mergeMods(old_bytes, bytes)
                     if(merged != "not_changed"){
-                        this.changed = true
                         bytes = merged
                     }
                 }
