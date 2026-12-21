@@ -51,8 +51,8 @@ export async function bsq_mod_sync():Promise<boolean /* true means updated */>{
     }
 
 
-    csv_file.push(["QMOD_META_TRANSLATORS_METADATA", "translators of quest mod metadata(name/desc)", "quest_mod_meta_translator_placeholder"])
-    csv_file.push(["QMOD_META_TRANSLATORS_MOD", "translators of quest mods", "quest_mod_translator_placeholder"])
+    csv_file.push(["QMOD_META_TRANSLATORS_METADATA", "translators of quest mod metadata(name/desc)", "DO NOT TRANSLATE THIS. Write your name here if you are translator of quest mod metadata."])
+    csv_file.push(["QMOD_META_TRANSLATORS_MOD", "translators of quest mods", "DO NOT TRANSLATE THIS. Write your name here if you are translator of quest mods."])
     for(let info of infos){
         csv_file.push(["QMOD_META_" + info[0] + "_NAME",`mod name of ${info[0]} (${info[1].latest_seen_game_ver})`,info[1].name])
         csv_file.push(["QMOD_META_" + info[0] + "_DESC",`mod description of ${info[0]} (${info[1].latest_seen_game_ver})`,info[1].desc])
