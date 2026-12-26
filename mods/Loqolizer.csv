@@ -1,17 +1,17 @@
-LANGUAGE_EN,description,English,French,Spanish,German,Italian,Portuguese (Brazil),Portuguese,Russian,Greek,Turkish,Danish,Norwegian,Swedish,Dutch,Polish,Finnish,Japanese,Simplified Chinese,Traditional Chinese,Korean,Czech,Hungarian,Romanian,Thai,Bulgarian,Hebrew,Arabic,Bosnian
-csv2hpp_config_key_start=LOQOLIZER_,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-Polyglot,(don't delete this line),(anything before this line will be parsed as csv but ignored),,,,,,,,,,,,,,,,,,,,,,,,,,,
-LOQOLIZER_SETTHING_LABEL_LANGUAGE,Language Select tab label,Language,,,,,,,,,,,,,,,,,,,,,,,,,,,
-LOQOLIZER_SETTHING_MENU_TITLE,Mod menu title at left,Mod Language,,,,,,,,,,,,,,,,,,,,,,,,,,,
-LOQOLIZER_SETTHING_APPLY_NOW,button title,Apply Now,,,,,,,,,,,,,,,,,,,,,,,,,,,
-LOQOLIZER_SETTHING_TEXT_KEPT,a text hint,Some text will not changed until you restart game.,,,,,,,,,,,,,,,,,,,,,,,,,,,
-LOQOLIZER_SETTHING_EMBBED_DATA_TITLE,title of embbed data list view,Embbed Datas:,,,,,,,,,,,,,,,,,,,,,,,,,,,
-LOQOLIZER_FOLLOW_GAME,the first option in language select dropdown,Follow Game,,,,,,,,,,,,,,,,,,,,,,,,,,,
-LOQOLIZER_TRANSLATE_LOADED,display if a mod's translate is loaded,[loaded],,,,,,,,,,,,,,,,,,,,,,,,,,,
-LOQOLIZER_TRANSLATE_NOT_LOADED,display if a mod's translate is not loaded,[not loaded],,,,,,,,,,,,,,,,,,,,,,,,,,,
-LOQOLIZER_GAME_TRANSLATED_BY,,Base game is translated by <color=#bababa>{0}</color>,,,,,,,,,,,,,,,,,,,,,,,,,,,
-LOQOLIZER_REFRESH_MANIFEST,manifest tells the mod if we have newer translates in internet,Refresh manifest,,,,,,,,,,,,,,,,,,,,,,,,,,,
-LOQOLIZER_DOWNLOAD_TRANSLATE,click this button will download translate from the internet,Download,,,,,,,,,,,,,,,,,,,,,,,,,,,
-LOQOLIZER_SETTHING_ENABLE_GAME_LOCALIZE,(deprecated when csv update) a toggle title,Enable Game Localize,,,,,,,,,,,,,,,,,,,,,,,,,,,
-LOQOLIZER_SETTHING_ENABLE_GAME_LOCALIZE_HINT,(deprecated when csv update) hover hint,"Turn off this will disable game localize, but mod localize still works.",,,,,,,,,,,,,,,,,,,,,,,,,,,
-LOQOLIZER_SETTHING_HINT_RESTART_REQUIRED,(deprecated when csv update) ,*Game Restart Required,,,,,,,,,,,,,,,,,,,,,,,,,,,
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200069-BUR 1798261266 2181877349</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
